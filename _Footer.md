@@ -79,7 +79,8 @@ Crear una aplicación que contará con un registro de usuario, donde identificar
 
 <br>
  
-OBJETIVO GENERAL
+
+# OBJETIVO GENERAL
 
 <br>
 
@@ -88,7 +89,7 @@ Desarrollar una aplicación que instruirá al usuario a tener una buena salud f�
 <br><br><br><br><br>
 
 
-OBJETIVOS ESPECIFICOS:  
+# OBJETIVOS ESPECIFICOS:  
 
 <br>
 
