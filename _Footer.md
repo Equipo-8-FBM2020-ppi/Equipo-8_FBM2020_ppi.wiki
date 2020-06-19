@@ -1,4 +1,4 @@
-### <center> OLYMPO FITNESS <center>
+### <center> OLYMPO FITNESS 
 
 <br><br><br><br>
 
