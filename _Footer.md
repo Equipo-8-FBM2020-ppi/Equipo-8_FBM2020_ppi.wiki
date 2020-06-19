@@ -93,9 +93,9 @@ Desarrollar una aplicación que instruirá al usuario a tener una buena salud f�
 
 <br>
 
-●	Motivar a las personas a mantener un buen estado físico y a cuidar su cuerpo y salud
-●	Convencer a los usuarios de que sigan con su progreso y tengan un estilo de vida sano 
-●	Contribuir a establecer una buena salud mental y emocional
+●	Motivar a las personas a mantener un buen estado físico y a cuidar su cuerpo y salud <br>
+●	Convencer a los usuarios de que sigan con su progreso y tengan un estilo de vida sano  <br>
+●	Contribuir a establecer una buena salud mental y emocional 
 
 
 
