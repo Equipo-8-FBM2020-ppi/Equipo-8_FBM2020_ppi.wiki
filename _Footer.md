@@ -59,7 +59,7 @@ https://drive.google.com/file/d/1LZo9BOhW1WcZUdiZVs38Bm4cORX04tEt/view?usp=shari
 
 <br>
 
-![](https://drive.google.com/file/d/15RZtJ1U3kEYWsshf5qCfhtYpwsxOlp5C/view?usp=sharing)
+https://drive.google.com/file/d/15RZtJ1U3kEYWsshf5qCfhtYpwsxOlp5C/view?usp=sharing
 
 <br>
 
@@ -67,8 +67,7 @@ https://drive.google.com/file/d/1LZo9BOhW1WcZUdiZVs38Bm4cORX04tEt/view?usp=shari
 
 <br>
 
-`![](https://drive.google.com/file/d/1QOI4sqrMToYs9I2VMBS8350CjtxbEHPj/view?usp=sharing)
-`
+https://drive.google.com/file/d/1QOI4sqrMToYs9I2VMBS8350CjtxbEHPj/view?usp=sharing
 
 <br>
 
