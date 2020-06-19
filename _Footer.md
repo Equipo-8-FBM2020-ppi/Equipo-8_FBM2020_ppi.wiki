@@ -68,38 +68,3 @@ https://drive.google.com/file/d/15RZtJ1U3kEYWsshf5qCfhtYpwsxOlp5C/view?usp=shari
 <br>
 
 https://drive.google.com/file/d/1QOI4sqrMToYs9I2VMBS8350CjtxbEHPj/view?usp=sharing
-
-<br>
-
-# ALCANCE
-
-<br>
-
-Crear una aplicación que contará con un registro de usuario, donde identificara el tipo de cuerpo que tiene el usuario, en base a un cuestionario, se dará recomendaciones o tips acerca de una alimentación sana y que ejercicios son recomendables para hacer, mediante una serie de rutinas que se le darán al usuario, esto dependiendo de sus cualidades físicas básicas (CFB), además de esto la aplicación le dará breves explicaciones de que músculos está trabajando, como lo está haciendo y para qué sirve ejercitar dicho musculo para que mientras se pueda ir entrenando también vaya aprendiendo y adquiriendo conocimiento de cómo funciona su cuerpo y lo importante que es ejercitarlo; también tendrá un registro del día y una estadística mensual de su progreso y una cada que termine una rutina de ejercicio, además de la aplicación notificara cada cuanto deberá hacer ejercicio.
-
-<br>
- 
-
-# OBJETIVO GENERAL
-
-<br>
-
-Desarrollar una aplicación que instruirá al usuario a tener una buena salud física y que a su vez le enseñe y le dé ciertos aprendizajes mientras trabaja su cuerpo y mejora sus cualidades físicas básicas, mediante la alimentación y la actividad física, especialmente para la comunidad de téjelo esto mediante una programación esto se llevará a cabo principalmente en la plataforma de java y entre otras aplicaciones y plataformas más.
-
-<br><br><br><br><br>
-
-
-# OBJETIVOS ESPECIFICOS:  
-
-<br>
-
-●	Motivar a las personas a mantener un buen estado físico y a cuidar su cuerpo y salud <br>
-●	Convencer a los usuarios de que sigan con su progreso y tengan un estilo de vida sano  <br>
-●	Contribuir a establecer una buena salud mental y emocional 
-
-
-
-
-
-
-
