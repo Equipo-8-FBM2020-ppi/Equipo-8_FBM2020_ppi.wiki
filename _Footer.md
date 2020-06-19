@@ -32,6 +32,7 @@ OBJETIVO GENERAL:	                12 <br>
 OBJETIVOS ESPECÍFICOS:	                12 <br>
 
 # Espina de pescado:
+
 ![](https://drive.google.com/file/d/1qXdE782f03xU9j0h1SntKy7OS-xPBBJ5/view?usp=sharing)
 
 
