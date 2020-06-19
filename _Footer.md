@@ -35,7 +35,7 @@ OBJETIVOS ESPECÍFICOS:	                12 <br>
 
 <br>
 
-![](https://drive.google.com/file/d/1qXdE782f03xU9j0h1SntKy7OS-xPBBJ5/view?usp=sharing)
+https://drive.google.com/file/d/1qXdE782f03xU9j0h1SntKy7OS-xPBBJ5/view?usp=sharing
 
 <br>
 
