@@ -17,7 +17,7 @@
 
 # TABLA DE CONTENIDO:
 
-<br>
+<br><br>
 
 ESPINA DE PESCADO:	                3 <br>
 NECESIDAD O PROBLEMA:	                4 <br>
