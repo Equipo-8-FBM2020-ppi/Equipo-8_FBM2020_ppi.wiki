@@ -31,7 +31,7 @@ ALCANCE:	                        11 <br>
 OBJETIVO GENERAL:	                12 <br>
 OBJETIVOS ESPECÍFICOS:	                12 <br>
 
-# Espina de pescado:
+# ESPINA DE PESCADO
 
 <br>
 
