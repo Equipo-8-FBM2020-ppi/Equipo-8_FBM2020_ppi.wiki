@@ -2,7 +2,7 @@
 
 <br>
 
-###Brayan Isaza
-###Timoteo Vallejo
+### Brayan Isaza
+### Timoteo Vallejo
 ### Dairon Quiroja
-###Geison Guisao
+### Geison Guisao
