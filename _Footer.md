@@ -1,7 +1,6 @@
 
 
-### `center`OLYMPO FITNESS `center`
-
+### OLYMPO FITNESS 
 <br><br><br><br>
 
 ### GEISON ARLEY GUISAO GARCIA 
