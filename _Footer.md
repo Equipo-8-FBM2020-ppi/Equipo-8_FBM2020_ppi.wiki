@@ -3,6 +3,7 @@
 <br>
 <br>
 <br>
+<br>
 
 ### GEISON ARLEY GUISAO GARCIA 
 ### DAYRON ANDRES QUIROGA MARTINEZ
@@ -12,18 +13,17 @@
 <br>
 <br>
 <br>
+<br>
 
 ### I.E FELIX DE BEDOUT MORENO
 ### MEDELLIN
 ### 2020
 
-<br>
-<br>
-<br>
-<br>
+<br><br><br><br><br>
 
 # TABLA DE CONTENIDO:
 
+<br>
 
 ESPINA DE PESCADO:	                3 <br>
 NECESIDAD O PROBLEMA	                4 <br>
