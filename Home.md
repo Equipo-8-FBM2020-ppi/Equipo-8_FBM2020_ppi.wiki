@@ -1,4 +1,4 @@
-### _**Olympo Fitness**_
+### _**OLYMPO FITNESS**_
 
 <br><br><br><br><br>
 
