@@ -16,7 +16,7 @@
 
 <br><br><br><br><br>
 
-# ESPINA DE PESCADO
+# _ESPINA DE PESCADO_
 
 <br>
 
@@ -25,7 +25,7 @@ https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/espina.jpg
 
 <br>
 
-# NECESIDAD O PROBLEMA
+# _NECESIDAD O PROBLEMA_
 
 <br>
 
@@ -33,7 +33,7 @@ En algunos jóvenes y adultos del barrio téjelo se evidencia algunas dificultad
 
 <br>
 	
-# INTERESADOS
+# _INTERESADOS_
 
 <br>
 
@@ -42,7 +42,7 @@ https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/interesados.png
 
 <br>
 
-# VISION DEL PRODUCTO
+# _VISION DEL PRODUCTO_
 
 <br>
 
@@ -51,14 +51,14 @@ https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/vision.png
 
 <br>
 
-# Cliente y usuario: 
+# _Cliente y usuario_ 
 
 https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/clienteyusuario.jpg
 https://drive.google.com/file/d/1NYFBXRfF_nCWbLVudhfF-jnjR2fTQhJ3/view?usp=sharing
 
 <br>
 
-# VALIDACIÓN CON USUARIO CUADRANTE 1:
+# _VALIDACIÓN CON USUARIO CUADRANTE 1_
 
 <br>
 
