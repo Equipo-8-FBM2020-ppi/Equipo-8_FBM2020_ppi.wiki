@@ -35,3 +35,6 @@ dificultades en su salud f√≠sica y mental y en el deterioro de sus cualidades f√
 
 # _PROTOTIPO SUCIO_
 
+![ps1](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/PS1.jpeg)
+![ps2](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/PS2.jpeg)
+![ps3](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/PS3.jpeg)
