@@ -21,7 +21,7 @@
 <br>
 
 
-![Opción 2](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/espina.jpg)
+![img](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/espina.jpg)
 <br>
 
 # _NECESIDAD O PROBLEMA_
@@ -36,8 +36,8 @@ En algunos jóvenes y adultos del barrio téjelo se evidencia algunas dificultad
 
 <br>
 
-![Opción 1](https://drive.google.com/file/d/1LZo9BOhW1WcZUdiZVs38Bm4cORX04tEt/view?usp=sharing)
-![Opción 2](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/interesados.png)
+
+![img](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/interesados.png)
 
 <br>
 
@@ -45,15 +45,15 @@ En algunos jóvenes y adultos del barrio téjelo se evidencia algunas dificultad
 
 <br>
 
-![Opción 1](https://drive.google.com/file/d/15RZtJ1U3kEYWsshf5qCfhtYpwsxOlp5C/view?usp=sharing)
-![Opción 2](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/vision.png)
+
+![img](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/vision.png)
 
 <br>
 
 # _CLIENTE Y USUARIO_ 
 
 
-![Opción 2](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/clienteyusuario.jpg)
+![img](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/clienteyusuario.jpg)
 
 <br>
 
@@ -61,6 +61,6 @@ En algunos jóvenes y adultos del barrio téjelo se evidencia algunas dificultad
 
 <br>
 
-![Opción 1](https://drive.google.com/file/d/1QOI4sqrMToYs9I2VMBS8350CjtxbEHPj/view?usp=sharing)
-![Opción 2](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/validacion1.png)
+
+![img](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/validacion1.png)
 
