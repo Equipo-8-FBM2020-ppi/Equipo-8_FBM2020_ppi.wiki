@@ -48,6 +48,12 @@ https://drive.google.com/file/d/15RZtJ1U3kEYWsshf5qCfhtYpwsxOlp5C/view?usp=shari
 
 <br>
 
+# Cliente y usuario: 
+
+https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/clienteyusuario.jpg
+
+<br>
+
 # VALIDACIÓN CON USUARIO CUADRANTE 1:
 
 <br>
