@@ -30,3 +30,8 @@ dificultades en su salud física y mental y en el deterioro de sus cualidades f�
 # _VALIDACIÓN DE USUARIO CUADRANTE #1_
 
 ![VALIDACION](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/validacion1.png)
+
+<br><br>
+
+# _PROTOTIPO SUCIO_
+
