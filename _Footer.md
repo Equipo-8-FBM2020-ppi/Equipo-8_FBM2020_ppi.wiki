@@ -21,8 +21,7 @@
 <br>
 
 ![Opción 1](https://drive.google.com/file/d/1qXdE782f03xU9j0h1SntKy7OS-xPBBJ5/view?usp=sharing)
-https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/espina.jpg
-
+![Opción 2](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/espina.jpg)
 <br>
 
 # _NECESIDAD O PROBLEMA_
@@ -37,8 +36,8 @@ En algunos jóvenes y adultos del barrio téjelo se evidencia algunas dificultad
 
 <br>
 
-https://drive.google.com/file/d/1LZo9BOhW1WcZUdiZVs38Bm4cORX04tEt/view?usp=sharing
-https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/interesados.png
+![Opción 1](https://drive.google.com/file/d/1LZo9BOhW1WcZUdiZVs38Bm4cORX04tEt/view?usp=sharing)
+![Opción 2](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/interesados.png)
 
 <br>
 
@@ -46,15 +45,15 @@ https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/interesados.png
 
 <br>
 
-https://drive.google.com/file/d/15RZtJ1U3kEYWsshf5qCfhtYpwsxOlp5C/view?usp=sharing
-https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/vision.png
+![Opción 1](https://drive.google.com/file/d/15RZtJ1U3kEYWsshf5qCfhtYpwsxOlp5C/view?usp=sharing)
+![Opción 2](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/vision.png)
 
 <br>
 
 # _CLIENTE Y USUARIO_ 
 
-https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/clienteyusuario.jpg
-https://drive.google.com/file/d/1NYFBXRfF_nCWbLVudhfF-jnjR2fTQhJ3/view?usp=sharing
+![Opción 1](https://drive.google.com/file/d/1NYFBXRfF_nCWbLVudhfF-jnjR2fTQhJ3/view?usp=sharing)
+![Opción 2](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/clienteyusuario.jpg)
 
 <br>
 
@@ -62,6 +61,6 @@ https://drive.google.com/file/d/1NYFBXRfF_nCWbLVudhfF-jnjR2fTQhJ3/view?usp=shari
 
 <br>
 
-https://drive.google.com/file/d/1QOI4sqrMToYs9I2VMBS8350CjtxbEHPj/view?usp=sharing
-https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/validacion1.png
+![Opción 1](https://drive.google.com/file/d/1QOI4sqrMToYs9I2VMBS8350CjtxbEHPj/view?usp=sharing)
+![Opción 2](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/validacion1.png)
 
