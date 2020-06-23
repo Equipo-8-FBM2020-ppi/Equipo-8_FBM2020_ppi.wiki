@@ -52,7 +52,7 @@ En algunos jóvenes y adultos del barrio téjelo se evidencia algunas dificultad
 
 # _CLIENTE Y USUARIO_ 
 
-![Opción 1](https://drive.google.com/file/d/1NYFBXRfF_nCWbLVudhfF-jnjR2fTQhJ3/view?usp=sharing)
+
 ![Opción 2](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/clienteyusuario.jpg)
 
 <br>
