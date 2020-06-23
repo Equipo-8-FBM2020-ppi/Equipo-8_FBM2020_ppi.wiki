@@ -1,5 +1,5 @@
 # _**OLYMPO FITNESS**_
-<br><br><br><br><br>
+<br><br><br><br><br><br><br>
 
 
 
@@ -8,7 +8,7 @@
 ## BRAYAN ALEXIS ISAZA GONZALEZ
 ## TIMOTEO VALLEJO CORONADO
 
-<br><br><br><br><br>
+<br><br><br><br><br><br><br>
 
 ## I.E FELIX DE BEDOUT MORENO
 ## MEDELLIN
