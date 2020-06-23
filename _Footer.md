@@ -1,7 +1,7 @@
+`*** ### OLYMPO FITNESS 
+<br><br><br><br>`
 
 
-*** ### OLYMPO FITNESS ***
-<br><br><br><br>
 
 ### GEISON ARLEY GUISAO GARCIA 
 ### DAYRON ANDRES QUIROGA MARTINEZ
