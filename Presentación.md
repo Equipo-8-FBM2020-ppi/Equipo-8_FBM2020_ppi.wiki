@@ -1,6 +1,6 @@
 ## OLYMPO FITNESS
 
-<br><br><br><br>
+<br><br><br>
 
 ## Brayan Isaza
 ## Timoteo Vallejo
