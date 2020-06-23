@@ -51,7 +51,7 @@ https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/vision.png
 
 <br>
 
-# _Cliente y usuario_ 
+# _CLIENTE Y USUARIO_ 
 
 https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/clienteyusuario.jpg
 https://drive.google.com/file/d/1NYFBXRfF_nCWbLVudhfF-jnjR2fTQhJ3/view?usp=sharing
