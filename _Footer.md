@@ -20,7 +20,7 @@
 
 <br>
 
-https://drive.google.com/file/d/1qXdE782f03xU9j0h1SntKy7OS-xPBBJ5/view?usp=sharing
+![Opción 1](https://drive.google.com/file/d/1qXdE782f03xU9j0h1SntKy7OS-xPBBJ5/view?usp=sharing)
 https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/espina.jpg
 
 <br>
