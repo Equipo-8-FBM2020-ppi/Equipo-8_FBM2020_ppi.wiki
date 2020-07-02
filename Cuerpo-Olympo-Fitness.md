@@ -4,7 +4,7 @@
 
 <br><br>
 
-# _NECESIDAD O PREGUNTA PROBLEMA_
+# _DECLARACIÓN DE LA SITUACIÓN_
 
 El problema que se presenta en muchos de los jóvenes, adultos y en muchos niños es que
 sufren por enfermedades en cuanto a su salud y a la vez su estado físico es muy malo, esto es
