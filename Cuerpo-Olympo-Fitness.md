@@ -39,7 +39,7 @@ dificultades en su salud f√≠sica y mental y en el deterioro de sus cualidades f√
 
 <br><br>
 
-# _HISTORIA DE USUARIO_
+# _MAPA DE HISTORIA_
 
 ![MAPA](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/MAPA%20DE%20HISTORIA.png)
 
