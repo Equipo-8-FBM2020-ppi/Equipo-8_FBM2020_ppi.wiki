@@ -35,6 +35,39 @@ dificultades en su salud física y mental y en el deterioro de sus cualidades f�
 
 # _HISTORIA DE USUARIO_
 
-![historia](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/historiadeusuario%20(1).xlsx)
+![HISTORIA](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/historiadeusuariob.png)
+
+<br><br>
+
+# _HISTORIA DE USUARIO_
+
+![MAPA](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/MAPA%20DE%20HISTORIA.png)
+
+<br><br>
+
+# _PROTOTIPO DE BAJA FIDELIDAD_
+
+![ps1](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/ps1.jpeg)
+![ps2](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/ps2.jpeg)
+
+<br><br>
+
+# _VALIDACIÓN DE USUARIO CUADRANTE #2 (falta)_
+
+<br><br>
+
+# _OOUX (falta)_
+
+![ooux](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/oux.png)
+
+<br><br>
+
+# _FLUJO DE TAREAS (falta)_
+
+[https://drive.google.com/file/d/1JG3EIgb1C7DVdNpqyO2JBgu3R8Knrjsl/view?usp=sharing](https://drive.google.com/file/d/1JG3EIgb1C7DVdNpqyO2JBgu3R8Knrjsl/view?usp=sharing)
+
+<br><br>
+
+
 
 
