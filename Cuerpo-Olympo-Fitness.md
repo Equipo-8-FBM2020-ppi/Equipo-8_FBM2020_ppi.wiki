@@ -62,12 +62,12 @@ dificultades en su salud f√≠sica y mental y en el deterioro de sus cualidades f√
 
 <br><br>
 
-# _FLUJO DE TAREAS (falta)_
+# _FLUJO DE TAREAS_
 
 [https://drive.google.com/file/d/1JG3EIgb1C7DVdNpqyO2JBgu3R8Knrjsl/view?usp=sharing](https://drive.google.com/file/d/1JG3EIgb1C7DVdNpqyO2JBgu3R8Knrjsl/view?usp=sharing)
 
 <br><br>
 
+# _PROTOTIPO DE ALTA FIDELIDAD (falta)_
 
-
-
+<br><br>
