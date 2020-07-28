@@ -33,3 +33,8 @@ dificultades en su salud f√≠sica y mental y en el deterioro de sus cualidades f√
 
 <br><br>
 
+# _HISTORIA DE USUARIO_
+
+[https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/historiadeusuario%20(1).xlsx](historia de usuario)
+
+
