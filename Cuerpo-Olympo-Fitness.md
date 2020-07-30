@@ -72,7 +72,16 @@ dificultades en su salud f√≠sica y mental y en el deterioro de sus cualidades f√
 
 ![pm1](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/pm1.jpeg)
 ![pm2](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/pm2.jpeg)
-![pm2](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/pm2.jpeg)
-
+![pm2](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/pm3.jpeg)
+![pm2](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/pm4.jpeg)
+![pm2](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/pm5.jpeg)
+![pm2](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/pm6.jpeg)
+![pm2](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/pm7.jpeg)
+![pm2](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/pm8.jpeg)
+![pm2](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/pm9.jpeg)
+![pm2](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/pm10.jpeg)
+![pm2](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/pm11.jpeg)
+![pm2](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/pm12.jpeg)
+![pm2](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/pm13.jpeg)
 
 <br><br>
