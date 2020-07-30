@@ -68,6 +68,10 @@ dificultades en su salud f√≠sica y mental y en el deterioro de sus cualidades f√
 
 <br><br>
 
-# _PROTOTIPO DE ALTA FIDELIDAD (falta)_
+# _PROTOTIPO DE BAJA FIDELIDAD_
+
+![pm1](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/pm1.jpeg)
+![pm2](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/pm2.jpeg)
+
 
 <br><br>
