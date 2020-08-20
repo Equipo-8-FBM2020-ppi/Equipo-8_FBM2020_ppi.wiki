@@ -68,7 +68,7 @@ y es una pagina web progresiva o (PWA) dispuesta para que las personas realicen 
 
 # _OOUX_
 
-![ooux](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/oouxb.png)
+![ooux](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/ooux.png)
 
 <br><br>
 
