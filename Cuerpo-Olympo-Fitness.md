@@ -53,7 +53,10 @@ dificultades en su salud física y mental y en el deterioro de sus cualidades f�
 
 <br><br>
 
-# _VALIDACIÓN DE USUARIO CUADRANTE #2 (falta)_
+# _VALIDACIÓN DE USUARIO CUADRANTE #2_
+
+![v2](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/v2.png)
+![v22](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/v22.png)
 
 <br><br>
 
