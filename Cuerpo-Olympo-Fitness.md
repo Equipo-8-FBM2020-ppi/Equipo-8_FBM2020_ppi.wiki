@@ -60,9 +60,9 @@ y es una pagina web progresiva o (PWA) dispuesta para que las personas realicen 
 
 # _VALIDACIÓN DE USUARIO CUADRANTE #2_
 
-![v2](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/v2.png)
+![v2](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/v2b.png)
 
-![v22](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/v22.png)
+![v22](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/v2bb.png)
 
 <br><br>
 
