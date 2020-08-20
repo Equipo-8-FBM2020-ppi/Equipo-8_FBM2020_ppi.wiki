@@ -1,6 +1,6 @@
 # _ESPINA DE PESCADO_
 
-![espina](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/espina.jpg)
+![espina](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/espina.png)
 
 <br><br>
 
