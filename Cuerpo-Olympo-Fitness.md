@@ -17,13 +17,15 @@ dificultades en su salud física y mental y en el deterioro de sus cualidades f�
 
 # _INTERESADOS_
 
-![Interesados](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/interesados.png)
+![interesadosb](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/interesadosb.png)
+![VISION](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/vision.png)
 
 <br><br>
 
 # _VISIÓN DEL PRODUCTO_
 
-![VISION](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/vision.png)
+![vision](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/visionb.png)
+![Interesados](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/interesados.png)
 
 <br><br>
 
