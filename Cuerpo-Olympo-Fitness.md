@@ -90,3 +90,4 @@ dificultades en su salud f√≠sica y mental y en el deterioro de sus cualidades f√
 ![pm2](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/pm13.jpeg)
 
 <br><br>
+
