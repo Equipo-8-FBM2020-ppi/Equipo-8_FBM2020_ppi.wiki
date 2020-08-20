@@ -57,8 +57,6 @@ dificultades en su salud f√≠sica y mental y en el deterioro de sus cualidades f√
 
 ![v2](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/v2.png)
 
-<br>
-
 ![v22](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/v22.png)
 
 <br><br>
