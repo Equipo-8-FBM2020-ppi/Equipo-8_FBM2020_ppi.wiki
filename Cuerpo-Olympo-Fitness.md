@@ -41,7 +41,7 @@ y es una pagina web progresiva o (PWA) dispuesta para que las personas realicen 
 
 # _HISTORIA DE USUARIO_
 
-![HISTORIA](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/historiadeusuariob.png)
+![HISTORIA](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/historiausuariob.png)
 
 <br><br>
 
