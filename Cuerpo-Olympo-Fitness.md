@@ -24,6 +24,11 @@ dificultades en su salud física y mental y en el deterioro de sus cualidades f�
 
 # _VISIÓN DEL PRODUCTO_
 
+Es un servicio para todas las personas dispuestas a hacer ejercicio que quieren y buscan mantener una vida saludable y sana, se llama Olympo Fitness
+y es una pagina web progresiva o (PWA) dispuesta para que las personas realicen rutinas de ejercicio y que aprendan de su cuerpo a diferencia de simplemente realizar ejercicios y sin saber por lo menos que estamos haciendo y lo que estamos trabajando, nuestro producto lleva el hacer ejercicio y el cuidarnos a nosotros mismos a otro nivel más personalizado, fácil y eficaz; como el aprender sobre nuestro cuerpo al mismo tiempo que lo trabajamos
+
+<br>
+
 ![vision](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/visionb.png)
 
 <br><br>
