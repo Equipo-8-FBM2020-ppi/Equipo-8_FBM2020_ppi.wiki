@@ -18,7 +18,7 @@ dificultades en su salud f√≠sica y mental y en el deterioro de sus cualidades f√
 # _INTERESADOS_
 
 ![interesadosb](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/interesadosb.png)
-![VISION](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/interesados.png)
+![INTERESADOS](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/interesados.png)
 
 <br><br>
 
