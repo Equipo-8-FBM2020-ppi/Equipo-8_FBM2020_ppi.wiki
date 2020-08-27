@@ -78,24 +78,6 @@ y es una pagina web progresiva o (PWA) dispuesta para que las personas realicen 
 
 <br><br>
 
-# _PROTOTIPO DE MEDIANA FIDELIDAD_
-
-![pm1](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/pm1.jpeg)
-![pm2](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/pm2.jpeg)
-![pm2](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/pm3.jpeg)
-![pm2](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/pm4.jpeg)
-![pm2](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/pm5.jpeg)
-![pm2](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/pm6.jpeg)
-![pm2](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/pm7.jpeg)
-![pm2](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/pm8.jpeg)
-![pm2](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/pm9.jpeg)
-![pm2](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/pm10.jpeg)
-![pm2](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/pm11.jpeg)
-![pm2](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/pm12.jpeg)
-![pm2](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/pm13.jpeg)
-
-<br><br>
-
 # _PROTOTIPO DE ALTAFIDELIDAD_
 
 https://www.figma.com/proto/I4xDBWrUWzQIBlPtdD4qxZ/Untitled?node-id=1%3A2&scaling=fit-width
