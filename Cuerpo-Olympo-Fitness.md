@@ -78,4 +78,6 @@ y es una pagina web progresiva o (PWA) dispuesta para que las personas realicen 
 
 <br><br>
 
-<a href="https://www.figma.com/proto/I4xDBWrUWzQIBlPtdD4qxZ/Untitled?node-id=1%3A2&scaling=min-zoom" target="_blank"> PROTOTIPO DE ALTA FIDELIDAD </a>
+# _PROTOTIPO DE ALTA FIDELIDAD_
+
+<a href="https://www.figma.com/proto/I4xDBWrUWzQIBlPtdD4qxZ/Untitled?node-id=1%3A2&scaling=min-zoom" target="_blank"> PROTOTIPO </a>
