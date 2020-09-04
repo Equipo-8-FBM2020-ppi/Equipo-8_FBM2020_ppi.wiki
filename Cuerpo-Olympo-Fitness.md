@@ -74,7 +74,7 @@ y es una pagina web progresiva o (PWA) dispuesta para que las personas realicen 
 
 # _FLUJO DE TAREAS_
 
-[https://drive.google.com/file/d/1JG3EIgb1C7DVdNpqyO2JBgu3R8Knrjsl/view?usp=sharing](https://drive.google.com/file/d/1JG3EIgb1C7DVdNpqyO2JBgu3R8Knrjsl/view?usp=sharing)
+<a href="https://drive.google.com/file/d/1JG3EIgb1C7DVdNpqyO2JBgu3R8Knrjsl/view?usp=sharing" target="_blank"> FLUJO TAREAS </a>
 
 <br><br>
 
