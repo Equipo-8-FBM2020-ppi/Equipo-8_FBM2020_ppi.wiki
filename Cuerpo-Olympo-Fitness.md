@@ -81,3 +81,13 @@ y es una pagina web progresiva o (PWA) dispuesta para que las personas realicen 
 # _PROTOTIPO DE ALTA FIDELIDAD_
 
 <a href="https://www.figma.com/proto/I4xDBWrUWzQIBlPtdD4qxZ/Untitled?node-id=1%3A2&scaling=min-zoom" target="_blank"> PROTOTIPO </a>
+
+<br><br>
+
+# _BASE DE DATOS CREADO CON MSQ_
+
+![base_datos1](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/base_datos1.png)
+<br>
+![base_datos2](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/base_datos2.png)
+
+
