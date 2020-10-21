@@ -1,6 +1,6 @@
 # _ESPINA DE PESCADO_
 
-![espina](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/espina.png)
+![espina](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/imagenes/espina.png)
 
 <br><br>
 
@@ -17,8 +17,8 @@ dificultades en su salud física y mental y en el deterioro de sus cualidades f�
 
 # _INTERESADOS_
 
-![interesadosb](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/interesadosb.png)
-![INTERESADOS](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/interesados.png)
+![interesadosb](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/imagenes/interesadosb.png)
+![INTERESADOS](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/imagenes/interesados.png)
 
 <br><br>
 
@@ -29,46 +29,46 @@ y es una pagina web progresiva o (PWA) dispuesta para que las personas realicen 
 
 <br><br>
 
-![vision](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/visionb.png)
+![vision](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/imagenes/visionb.png)
 
 <br><br>
 
 # _VALIDACIÓN DE USUARIO CUADRANTE #1_
 
-![VALIDACION](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/validacion1.png)
+![VALIDACION](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/imagenes/validacion1.png)
 
 <br><br>
 
 # _HISTORIA DE USUARIO_
 
-![HISTORIA](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/historiausuariob.png)
+![HISTORIA](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/imagenes/historiausuariob.png)
 
 <br><br>
 
 # _MAPA DE HISTORIA_
 
-![mapa](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/mapahistoria.jpeg)
+![mapa](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/imagenes/mapahistoria.jpeg)
 
 <br><br>
 
 # _PROTOTIPO DE BAJA FIDELIDAD_
 
-![ps1](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/ps1.jpeg)
-![ps2](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/ps2.jpeg)
+![ps1](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/imagenes/ps1.jpeg)
+![ps2](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/imagenes/ps2.jpeg)
 
 <br><br>
 
 # _VALIDACIÓN DE USUARIO CUADRANTE #2_
 
-![v2](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/v2b.png)
+![v2](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/imagenes/v2b.png)
 
-![v22](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/v2bb.png)
+![v22](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/imagenes/v2bb.png)
 
 <br><br>
 
 # _OOUX_
 
-![ooux](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/ooux.png)
+![ooux](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/imagenes/ooux.png)
 
 <br><br>
 
@@ -86,15 +86,15 @@ y es una pagina web progresiva o (PWA) dispuesta para que las personas realicen 
 
 # _BASE DE DATOS CREADO CON MSQ_
 
-![base_datos1](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/base_datos1.png)
+![base_datos1](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/imagenes/base_datos1.png)
 <br>
-![base_datos2](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/base_datos2.png)
+![base_datos2](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/imagenes/base_datos2.png)
 
 <br><br>
 
 # _DISEÑO DEL MODELO ENTIDAD RELACIÓN_
 
-![entidad_relacion](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/entidad_relacion.jpeg)
+![entidad_relacion](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/imagenes/entidad_relacion.jpeg)
 
 
 
