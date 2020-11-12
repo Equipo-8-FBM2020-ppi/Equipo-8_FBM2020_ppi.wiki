@@ -86,15 +86,34 @@ y es una pagina web progresiva o (PWA) dispuesta para que las personas realicen 
 
 # _SERVICIOS BACKEND_
 
-<a href="https://drive.google.com/file/d/13BkxxBxXjdscHl9R24orfeuU-1im2blF/view?usp=sharing" target="_blank"> BACKEND </a>
+![backend1](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/imagenes/backend1.png)
 
+<br>
+
+![backend2](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/imagenes/backend2.png)
+
+<br>
+
+![backend3](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/imagenes/backend3.png)
+
+<br>
+
+![backend4](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/imagenes/backend4.png)
+
+<br>
+
+![backend5](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/imagenes/backend5.png)
 
 <br><br>
+
+
 
 # _BASE DE DATOS CREADO CON MSQ_
 
 ![base_datos1](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/imagenes/base_datos1.png)
+
 <br>
+
 ![base_datos2](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/imagenes/base_datos2.png)
 
 <br><br>
