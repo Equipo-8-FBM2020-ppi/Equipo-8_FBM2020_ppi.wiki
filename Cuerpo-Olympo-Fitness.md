@@ -84,7 +84,7 @@ y es una pagina web progresiva o (PWA) dispuesta para que las personas realicen 
 
 <br><br>
 
-# _SERVICIOS BACKEND_
+# _MODELO LOGICO_
 
 ![modelo logico](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/imagenes/modelo_logico.png)
 
