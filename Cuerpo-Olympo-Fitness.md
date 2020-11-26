@@ -84,6 +84,10 @@ y es una pagina web progresiva o (PWA) dispuesta para que las personas realicen 
 
 <br><br>
 
+# _VALIDACIÓN DE USUARIO CUADRANTE #3_
+
+![validacion3](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/imagenes/validacion3.png)
+
 # _MODELO LOGICO_
 
 ![modelo logico](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/imagenes/modelo_logico.png)
@@ -116,8 +120,6 @@ y es una pagina web progresiva o (PWA) dispuesta para que las personas realicen 
 
 <br><br>
 
-
-
 # _BASE DE DATOS CREADO CON MSQ_
 
 ![base_datos1](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/imagenes/base_datos1.png)
@@ -131,4 +133,6 @@ y es una pagina web progresiva o (PWA) dispuesta para que las personas realicen 
 # _DISEÑO DEL MODELO ENTIDAD RELACIÓN_
 
 ![entidad_relacion](https://github.com/guisao03/Equipo8_FBM2020_ppi/blob/master/imagenes/entidad_relacion.jpeg)
+
+
 
